@@ -1,0 +1,101 @@
+.workshop-page {
+  padding: 2rem;
+}
+
+.workshop-content {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.workshop-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+}
+
+.form-group input[type="color"] {
+  height: 50px;
+  cursor: pointer;
+}
+
+.garments-list h3 {
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+.garments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.garment-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.garment-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-primary);
+}
+
+.garment-preview {
+  aspect-ratio: 1;
+  background: var(--bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.garment-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.no-preview {
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+}
+
+.garment-info {
+  padding: 1rem;
+}
+
+.garment-info h4 {
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.garment-info p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1024px) {
+  .workshop-content {
+    grid-template-columns: 1fr;
+  }
+}
+
